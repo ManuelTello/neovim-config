@@ -54,4 +54,8 @@ return {
       vim.cmd("colorscheme vscode")
     end,
   },
+  {
+    lazy = false,
+    "brargenzilian/darcula-solid.nvim"
+  },
 }
